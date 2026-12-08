@@ -1,0 +1,5 @@
+Model,Accuracy,DP diff (SPD),Disparate Impact,TPR diff,FPR diff,EqOdds gap (max),Avg Odds diff
+Baseline,0.708,-0.176,0.55,-0.123,-0.065,0.123,-0.094
+Reweighing,0.713,-0.133,0.612,-0.063,-0.027,0.063,-0.045
+Post-processing (EqOdds),0.649,-0.044,0.886,-0.087,0.094,0.094,0.004
+Reweighing + Post-proc,0.683,-0.068,0.803,-0.048,0.054,0.054,0.003
